@@ -47,3 +47,7 @@ OpenAPI Specification (formerly Swagger Specification) is an API description for
 * Contact information, license, terms of use and other information.resource methods to HTTP GET/PUT/POST/DELETE methods
 
 
+
+Why Use OpenAPI?
+The ability of APIs to describe their own structure is the root of all awesomeness in OpenAPI. Once written, an OpenAPI specification and Swagger tools can drive your API development further in various ways:
+
