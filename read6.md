@@ -13,6 +13,7 @@ HTTP allows for communication between a variety of hosts and clients, and suppor
 
 This makes HTTP a stateless protocol. The communication usually takes place over TCP/IP, but any reliable transport can be used. The default port for TCP/IP is 80, but other ports can also be used.
 
+
 ![](https://cdn.tutsplus.com/net/authors/jeremymcpeak/http1-request-response.png)
 
 
