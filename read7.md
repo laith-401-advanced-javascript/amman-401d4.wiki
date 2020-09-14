@@ -1,4 +1,4 @@
-# welcome To read 6 
+# welcome To read 7
 
 ## The Singleton
  object is implemented as an immediate anonymous function. The function executes immediately by wrapping it in brackets followed by two additional brackets. It is called anonymous because it doesn't have a name.
