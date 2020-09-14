@@ -40,3 +40,17 @@ app.post('/', function (req, res) {
 })
 ```
 
+```
+app.get('/', function (req, res) {
+  res.send('root')
+})
+This route path will match requests to /about.
+
+app.get('/about', function (req, res) {
+  res.send('about')
+})
+
+```
+
+Overview
+Express 4.0 comes with the new Router. Router is like a mini express application. It doesn't bring in views or settings, but provides us with the routing APIs like .use, .get, .param, and route.
