@@ -9,7 +9,7 @@ RBAC is nothing more than the idea of assigning system access to users based on 
 The question therefore is why, with an achievable and time-honored approach, we can’t seem to get a handle on access control. We are certainly being pushed in that direction of RBAC, with all of the major standards, including PCI DSS, HIPAA and Gramm-Leach-Bliley all requiring some form of it.
 
 
-[](https://www.dnsstuff.com/wp-content/uploads/2019/10/role-based-access-control.jpg)
+![](https://www.dnsstuff.com/wp-content/uploads/2019/10/role-based-access-control.jpg)
 
 
 Benefits of RBAC?
