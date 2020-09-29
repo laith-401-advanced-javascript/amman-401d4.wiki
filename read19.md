@@ -14,14 +14,14 @@ queue –> Which general bucket does this message belong for example “Database
 event –> What event has happened like “delete, add, update, connection lost, error”, etc.
 payload –> data associated with the event like “record id, record information, error text”, etc.
 
-##Real Time vs Queued Messaging (Links to an external site.)
+## Real Time vs Queued Messaging (Links to an external site.)
 
 messages are simply brokered by the server.
 They come in, are processed and are immediately broadcast out to subscribers.
 Should a subscriber at any point lose connection with the server,
 any messages broadcast by the server will clearly be missed by the client. These are known as “Real Time” messaging systems.
 
-##Socket.io Namespaces (Links to an external site.)
+## Socket.io Namespaces (Links to an external site.)
 
 Socket.IO allows you to “namespace” your sockets, which essentially means assigning different endpoints or paths.
 
